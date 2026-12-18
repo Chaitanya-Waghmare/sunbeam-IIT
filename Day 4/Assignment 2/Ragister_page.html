@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 638px;
+            padding: 45px 52px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        .card h1 {
+            text-align: center;
+            color: #2d2d2d;
+            font-size: 36px;
+            font-weight: bold;
+            margin: 0 0 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666666;
+            font-size: 20px;
+            margin: 0 0 32px;
+        }
+
+        .form-group {
+            margin-bottom: 26px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #333333;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .form-group input {
+            width: 100%;
+            height: 64px;
+            padding: 0 20px;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+            font-size: 20px;
+            color: #333333;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-group input::placeholder {
+            color: #777777;
+        }
+
+        .form-group input:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+        }
+
+        .btn-login {
+            width: 100%;
+            height: 66px;
+            margin-top: 8px;
+            background: #667eea;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-login:hover {
+            background: #5a6fd6;
+        }
+
+        .register {
+            text-align: center;
+            color: #555555;
+            font-size: 20px;
+            margin: 28px 0 0;
+        }
+
+        .register a {
+            color: #667eea;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .register a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <form class="card">
+        <h1>Create Account</h1>
+        <p class="subtitle">Register to get started</p>
+
+        <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="full name" id="email" placeholder="Enter your name" />
+        </div>
+
+         <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+        </div>
+
+         <div class="form-group">
+            <label for="phone numbber ">Phone Number</label>
+            <input type="tel" id="phone number" placeholder="Enter your phone number" />
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" />
+        </div>
+
+          <div class="form-group">
+            <label for="password">Conform Password</label>
+            <input type="password" id="password" placeholder="Enter your password" />
+        </div>
+
+        <button type="submit" class="btn-login">Login</button>
+
+        <p class="register">
+            Don't have an account? <a href="#">Register</a>
+        </p>
+    </form>
+</body>
+</html>
