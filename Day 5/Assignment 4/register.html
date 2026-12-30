@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | Sunbeam Institute</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+    <main class="auth-card">
+        <div class="auth-brand"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>
+                    <h2 style="color:#15375b">Sunbeam Institute</h2>
+                    <p style="color:#687789">Empowering Careers Through Technology</p>
+                </span></a></div>
+        <h1>Create Account</h1>
+        <p class="subtitle">Register to get started</p>
+        <form data-demo-form data-success="Registration form validated. Connect a backend to create real accounts.">
+            <div class="form-group"><label for="name">Full Name</label><input id="name" name="name" type="text"
+                    placeholder="Enter your name" required></div>
+            <div class="form-group"><label for="email">Email Address</label><input id="email" name="email" type="email"
+                    placeholder="Enter your email" required></div>
+            <div class="form-group"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel"
+                    pattern="[0-9+() -]{10,15}" placeholder="Enter your phone number" required></div>
+            <div class="form-group"><label for="password">Password</label><input id="password" name="password"
+                    type="password" minlength="6" placeholder="Create a password" required></div>
+            <div class="form-group"><label for="confirmPassword">Confirm Password</label><input id="confirmPassword"
+                    name="confirmPassword" type="password" minlength="6" placeholder="Confirm your password" required>
+            </div><button class="btn" type="submit">Register</button>
+            <div class="form-message" role="status"></div>
+        </form>
+        <p class="auth-bottom">Already have an account? <a href="login.html">Login</a></p><a class="back-home"
+            href="index.html">← Back to Home</a>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
